@@ -1,3 +1,7 @@
 .venv/
 __pycache__/
 .ipynb_checkpoints/
+
+# Datos procesados (se regeneran ejecutando los notebooks)
+data/processed/*
+!data/processed/.gitkeep
